@@ -1,0 +1,1 @@
+myPOS Checkout API is a customer friendly interface for e-commerce payment solutions for your Online store. 
